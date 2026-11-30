@@ -39,6 +39,7 @@ each_balance_minus = {}
 GROUPED = {}
 ALL_KEYWORDS = ['все','всех']
 EXCEPTWORDS = ['кроме']
+balance = {}
 
 operations = LOG.split("\n")
 operations = operations[1:len(operations)-1]
@@ -55,9 +56,6 @@ for name, alias in GROUPED_LIST.items():
 for name in GROUPED_LIST:
     each_balance_plus[name]=0
     each_balance_minus[name]=0
-
-print(operations)
-
 
 #Баланс каждого
 for line in operations:
@@ -159,10 +157,21 @@ for line in operations:
     if len(participants) == 0:
         continue
 
-    debtor_price = price / len(participants)
-    
-    for p in participants:
-        each_balance_minus[p] += debtor_price
+    total_kop = round(price * 100)
+    n = len(participants)
+    base = total_kop // n
+    rem = total_kop % n
+    # ИИ
+    for idx in range(n):
+        p = participants[idx]
+        if idx < rem:
+            share_kop = base + 1
+        else:
+            share_kop = base
+        share_rub = share_kop / 100
+        each_balance_minus[p] += share_rub
+
+    all_participants.append(participants)
 
     all_participants.append(participants)
 
@@ -175,6 +184,52 @@ for p_list in all_participants:
 
 if common is None:
     common = set()
+
+# Список переводов
+for name in GROUPED_LIST:
+    balance[name] = each_balance_plus[name] - each_balance_minus[name]
+debtors = [] #  долг положительным числом
+creditors = [] #  положительным числом
+
+for name in balance:
+    b = balance[name]
+    if b < -0.005:                 # должен 
+        debtors.append([name, -b])
+    elif b > 0.005:                # ему должны
+        creditors.append([name, b])
+
+transfers = []
+
+i = 0   # должник
+j = 0   # кредитор
+
+while i < len(debtors) and j < len(creditors):
+    debtor_name, debt = debtors[i]
+    creditor_name, credit = creditors[j]
+
+    # сколько переводим - минимум из долга и кредита
+    amount = debt
+    if credit < amount:
+        amount = credit
+
+    # записываем перевод
+    transfers.append((debtor_name, creditor_name, amount))
+
+    # уменьшаем долг и кредит
+    debtors[i][1] = debt - amount
+    creditors[j][1] = credit - amount
+
+    # кто обнулился двигаем дальше
+    if debtors[i][1] < 0.005:
+        i += 1
+    if creditors[j][1] < 0.005:
+        j += 1
+
+transfers.sort()
+
+for t in transfers:
+    debtor, creditor, amount = t
+    print(f"{debtor} → {creditor}: {round(amount, 2)}")
 
             
 print(f"Кто платил - {each_balance_plus} \n")
