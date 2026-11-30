@@ -63,7 +63,7 @@ print(operations)
 for line in operations:
     operation = line.split(" ")
     pay_name = operation[0].strip(" \t:;-").lower() #  ИИ
-
+    all_participants = []
     price = None
 
     merged = []
@@ -160,14 +160,26 @@ for line in operations:
         continue
 
     debtor_price = price / len(participants)
-
+    
     for p in participants:
         each_balance_minus[p] += debtor_price
-        
-            
 
+    all_participants.append(participants)
+
+common = None
+for p_list in all_participants:
+    if common is None:
+        common = set(p_list)
+    else:
+        common = common & set(p_list) #ИИ
+
+if common is None:
+    common = set()
+
+            
 print(f"Кто платил - {each_balance_plus} \n")
-print(f"Сколько должен - {each_balance_minus}")
+print(f"Сколько должен - {each_balance_minus}\n")
+print(f"Участвовали во всех тратах - {common}")
             
 
 
