@@ -1,0 +1,287 @@
+2026-10-24T16:10:36+09:00 | DEBUG | Кэш обновлён за 4558 мс
+2026-10-24T16:18:59+09:00 | INFO | Request 4298 handled in 8693 ms
+2026-10-24T16:22:56+09:00 | DEBUG | GC pause 52 ms
+2026-10-24T16:32:19+09:00 | INFO | User 7770 logged in
+2026-10-24T16:40:54+09:00 | INFO | User 214 logged in
+2026-10-24T16:50:30+09:00 | INFO | Request 1859 handled in 1787 ms
+2026-10-24T16:52:37+09:00 | INFO | Config reloaded
+2026-10-24T16:59:53+09:00 | INFO | Job 8902 finished, previous ERROR cleared
+2026-10-24T17:08:13+09:00 | INFO | Request 3067 handled in 6623 ms
+2026-10-24T17:14:02+09:00 | ERROR | Пользователь 808 не найден
+2026-10-24T17:20:25+09:00 | INFO | Health check ok
+2026-10-24T17:25:17+09:00 | INFO | Config reloaded
+2026-10-24T17:28:47+09:00 | INFO | Health check ok
+2026-10-24T17:31:09+09:00 | DEBUG | Pool size 3991
+2026-10-24T17:34:58+09:00 | DEBUG | GC pause 7341 ms
+2026-10-24T17:38:58+09:00 | WARNING | Certificate expires in 2 days
+2026-10-24T17:48:43+09:00 | DEBUG | Pool size 2308
+2026-10-24T17:54:17+09:00 | INFO | Job 6613 finished, previous ERROR cleared
+2026-10-24T17:58:57+09:00 | WARNING | Диск заполнен на 88%
+2026-10-24T18:04:04+09:00 | INFO | Пользователь 2930 вошёл в систему
+2026-10-24T18:06:00+09:00 | INFO | Job 1457 finished, previous ERROR cleared
+2026-10-24T18:12:27+09:00 | INFO | Health check ok
+2026-10-24T18:20:09+09:00 | INFO | User 8922 logged in
+2026-10-24T18:24:12+09:00 | WARNING | Slow query: 6047 ms
+2026-10-24T18:33:20+09:00 | INFO | Пользователь 9341 вошёл в систему
+2026-10-24T18:36:43+09:00 | INFO | Request 8220 handled in 5425 ms
+2026-10-24T18:43:47+09:00 | INFO | Config reloaded
+2026-10-24T18:48:56+09:00 | DEBUG | Cache miss for key user:4120
+2026-10-24T18:57:05+09:00 | DEBUG | Heartbeat 8326
+2026-10-24T19:05:46+09:00 | INFO | Config reloaded
+2026-10-24T19:15:20+09:00 | DEBUG | Сессий в памяти: 5838
+2026-10-24T19:21:38+09:00 | INFO | Request 4171 handled in 3017 ms
+2026-10-24T19:29:16+09:00 | INFO | Request 2785 handled in 8533 ms
+2026-10-24T19:32:41+09:00 | INFO | Request 9338 handled in 7908 ms
+2026-10-24T19:36:29+09:00 | INFO | Проверка связи: ок
+2026-10-24T19:40:48+09:00 | WARNING | Retry 5 of 5 | queue=orders
+2026-10-24T19:46:14+09:00 | INFO | Проверка связи: ок
+2026-10-24T19:51:42+09:00 | INFO | Config reloaded
+2026-10-24T20:00:13+09:00 | INFO | User 6410 logged in
+2026-10-24T20:03:07+09:00 | INFO | Config reloaded
+2026-10-24T20:13:07+09:00 | DEBUG | Cache miss for key user:29
+2026-10-24T20:18:23+09:00 | INFO | Request 4718 handled in 606 ms
+2026-10-24T20:21:05+09:00 | INFO | Config reloaded
+2026-10-24T20:26:35+09:00 | INFO | User 150 logged in
+2026-10-24T20:33:16+09:00 | Critical | Retry 3 of 5 | queue=orders
+2026-10-24T20:34:30+09:00 | INFO | Health check ok
+2026-10-24T20:40:54+09:00 | INFO | Запрос 1359 обработан за 1052 мс
+2026-10-24T20:48:20+09:00 | INFO | Config reloaded
+2026-10-24T20:57:28+09:00 | WARNING | Slow query: 5180 ms
+2026-10-24T21:00:01+09:00 | INFO | Request 9621 handled in 7284 ms
+2026-10-24T21:03:13+09:00 | DEBUG | GC pause 155 ms
+2026-10-24T21:12:30+09:00 | DEBUG | Cache miss for key user:8184
+2026-10-24T21:14:59+09:00 | INFO | Пользователь 6387 вошёл в систему
+2026-10-24T21:24:20+09:00 | WARNING | Slow query: 558 ms
+2026-10-24T21:33:16+09:00 | DEBUG | Heartbeat 6081
+2026-10-24T21:43:17+09:00 | INFO | Config reloaded
+2026-10-24T21:46:10+09:00 | INFO | Health check ok
+2026-10-24T21:49:34+09:00 | DEBUG | Pool size 8649
+2026-10-24T21:54:16+09:00 | INFO | Request 4460 handled in 2583 ms
+2026-10-24T22:00:18+09:00 | INFO | Request 5373 handled in 8572 ms
+2026-10-24T22:08:55+09:00 | INFO | Запрос 4500 обработан за 3458 мс
+2026-10-24T22:17:27+09:00 | ERROR | Очередь заказов переполнена: 9609 задач | ждём
+2026-10-24T22:19:37+09:00 | DEBUG | GC pause 9112 ms
+2026-10-24T22:23:13+09:00 | INFO | Job 3394 finished, previous ERROR cleared
+2026-10-24T22:32:52+09:00 | WARNING | Память: 3973 МБ из 16384
+2026-10-24T22:36:16+09:00 | INFO | Request 3311 handled in 6224 ms
+2026-10-24T22:38:36+09:00 | INFO | Пользователь 9780 вошёл в систему
+2026-10-24T22:39:38+09:00 | ERR | Config reloaded
+2026-10-24T22:47:24+09:00 | INFO | Проверка связи: ок
+2026-10-24T22:51:38+09:00 | WARNING | Certificate expires in 3 days
+2026-10-24T22:56:13+09:00 | DEBUG | Pool size 7760
+2026-10-24T23:03:50+09:00 | WARNING | Диск заполнен на 83%
+2026-10-24T23:08:51+09:00 | INFO | Запрос 1291 обработан за 1110 мс
+2026-10-24T23:14:55+09:00 | INFO | User 5420 logged in
+2026-10-24T23:23:20+09:00 | WARNING | Retry 5 of 5 | queue=orders
+2026-10-24T23:25:52+09:00 | INFO | User 100 logged in
+2026-10-24T23:27:53+09:00 | INFO | Request 1553 handled in 9496 ms
+2026-10-24T23:29:49+09:00 | WARNING | Slow query: 8670 ms
+2026-10-24T23:37:22+09:00 | WARNING | Slow query: 9862 ms
+2026-10-24T23:41:36+09:00 | INFO | Request 7604 handled in 2354 ms
+2026-10-24T23:44:05+09:00 | INFO | Health check ok
+2026-10-24T23:51:19+09:00 | INFO | User 633 logged in
+2026-10-25T00:00:50+09:00 | WARNING | Certificate expires in 2 days
+2026-10-25T00:04:34+09:00 | INFO | Health check ok
+2026-10-25T00:12:27+09:00 | DEBUG | Соединений в пуле: 1812
+2026-10-25T00:21:54+09:00 | WARNING | Retry 7 of 5 | queue=orders
+2026-10-25T00:29:04+09:00 | INFO | Health check ok
+2026-10-25T00:33:19+09:00 | WARNING | Certificate expires in 3 days
+2026-10-25T00:36:37+09:00 | INFO | User 4541 logged in
+2026-10-25T00:46:53+09:00 | DEBUG | Cache miss for key user:5154
+2026-10-25T00:54:29+09:00 | DEBUG | Heartbeat 2672
+2026-10-25T01:00:36+09:00 | INFO | Health check ok
+2026-10-25T01:03:43+09:00 | DEBUG | GC pause 4192 ms
+2026-10-25T01:06:00+09:00 | INFO | Пользователь 429 вошёл в систему
+2026-10-25T01:13:38+09:00 | INFO | Config reloaded
+2026-10-25T01:18:31+09:00 | WARNING | Certificate expires in 9 days
+2026-10-25T01:29:00+09:00 | DEBUG | Cache miss for key user:9771
+2026-10-25T01:32:57+09:00 | INFO | Job 8133 finished, previous ERROR cleared
+2026-10-25T01:35:21+09:00 | DEBUG | Pool size 1183
+2026-10-25T01:41:31+09:00 | DEBUG | Heartbeat 8409
+2026-10-25T01:45:00+09:00 | WARNING | Retry 7 of 5 | queue=orders
+2026-10-25T01:49:37+09:00 | WARNING | Retry 6 of 5 | queue=orders
+2026-10-25T01:56:44+09:00 | INFO | Request 5860 handled in 305 ms
+2026-10-25T01:59:18+09:00 | WARNING | Slow query: 6491 ms
+2026-10-25T02:09:20+09:00 | WARNING | Диск заполнен на 96%
+2026-10-25T02:09:22+09:00 | Critical | Certificate expires in 5 days
+2026-10-25T02:11:27+09:00 | INFO | Job 216 finished, previous ERROR cleared
+2026-10-25T02:15:16+09:00 | INFO | Health check ok
+2026-10-25T02:18:55+09:00 | WARNING | Slow query: 9434 ms
+2026-10-25T02:24:16+09:00 | INFO | Job 6908 finished, previous ERROR cleared
+2026-10-25T02:28:21+09:00 | INFO | Job 8352 finished, previous ERROR cleared
+2026-10-25T02:35:55+09:00 | INFO | Job 3223 finished, previous ERROR cleared
+2026-10-25T02:42:28+09:00 | INFO | Health check ok
+2026-10-25T02:47:58+09:00 | ERROR | Retry 4 of 5 failed | queue=orders
+2026-10-25T02:57:19+09:00 | INFO | Config reloaded
+2026-10-25T03:06:31+09:00 | INFO | Health check ok
+2026-10-25T03:09:58+09:00 | DEBUG | GC pause 8321 ms
+2026-10-25T03:17:02+09:00 | INFO | Config reloaded
+2026-10-25T03:25:35+09:00 | INFO | Health check ok
+2026-10-25T03:32:29+09:00 | INFO | Пользователь 2618 вошёл в систему
+2026-10-25T03:41:39+09:00 | INFO | User 7324 logged in
+2026-10-25T03:49:13+09:00 | DEBUG | GC pause 2927 ms
+2026-10-25T03:52:21+09:00 | INFO | Заказ 9955 оформлен
+2026-10-25T04:02:11+09:00 | WARNING | Certificate expires in 8 days
+2026-10-25T04:07:14+09:00 | WARNING | Certificate expires in 7 days
+2026-10-25T04:16:27+09:00 | INFO | Request 7600 handled in 6665 ms
+2026-10-25T04:24:26+09:00 | DEBUG | Cache miss for key user:8461
+2026-10-25T04:32:44+09:00 | INFO | Job 8389 finished, previous ERROR cleared
+2026-10-25T04:36:36+09:00 | WARNING | Память: 5492 МБ из 16384
+2026-10-25T04:38:30+09:00 | DEBUG | Cache miss for key user:2356
+2026-10-25T04:48:18+09:00 | ERROR | Пользователь 1303 не найден
+2026-10-25T04:57:19+09:00 | DEBUG | GC pause 7878 ms
+2026-10-25T05:07:13+09:00 | INFO | User 1274 logged in
+2026-10-25T05:15:29+09:00 | DEBUG | Кэш обновлён за 837 мс
+2026-10-25T05:18:55+09:00 | INFO | Request 8169 handled in 6436 ms
+2026-10-25T05:23:05+09:00 | WARNING | Диск заполнен на 82%
+2026-10-25T05:32:37+09:00 | DEBUG | Сессий в памяти: 1690
+2026-10-25T05:41:51+09:00 | DEBUG | Cache miss for key user:4322
+2026-10-25T05:45:42+09:00 | DEBUG | Кэш обновлён за 835 мс
+2026-10-25T05:54:40+09:00 | INFO | Health check ok
+2026-10-25T05:58:35+09:00 | DEBUG | Pool size 3583
+2026-10-25T06:08:00+09:00 | INFO | User 7272 logged in
+2026-10-25T06:12:17+09:00 | INFO | Config reloaded
+2026-10-25T06:14:31+09:00 | INFO | Health check ok
+2026-10-25T06:18:34+09:00 | WARNING | Slow query: 4871 ms
+2026-10-25T06:27:57+09:00 | INFO | Пользователь 1958 вошёл в систему
+2026-10-25T06:38:22+09:00 | DEBUG | Сессий в памяти: 9180
+2026-10-25T06:47:18+09:00 | INFO | Проверка связи: ок
+2026-10-25T06:49:33+09:00 | INFO | Пользователь 2409 вошёл в систему
+2026-10-25T06:57:14+09:00 | WARNING | Диск заполнен на 91%
+2026-10-25T07:00:32+09:00 | DEBUG | Pool size 23
+2026-10-25T07:06:18+09:00 | INFO | Пользователь 6846 вошёл в систему
+2026-10-25T07:10:49+09:00 | DEBUG | Heartbeat 9979
+2026-10-25T07:16:44+09:00 | INFO | Health check ok
+2026-10-25T07:18:37+09:00 | INFO | Запрос 3774 обработан за 6400 мс
+2026-10-25T07:22:02+09:00 | INFO | Job 869 finished, previous ERROR cleared
+2026-10-25T07:32:34+09:00 | WARNING | Slow query: 7967 ms
+2026-10-25T07:34:49+09:00 | INFO | Config reloaded
+2026-10-25T07:38:35+09:00 | WARNING | Certificate expires in 4 days
+2026-10-25T07:46:20+09:00 | DEBUG | GC pause 4654 ms
+2026-10-25T07:48:39+09:00 | WARNING | Retry 9 of 5 | queue=orders
+2026-10-25T07:57:59+09:00 | INFO | Заказ 4483 оформлен
+2026-10-25T08:06:26+09:00 | INFO | Проверка связи: ок
+2026-10-25T08:14:16+09:00 | INFO | Config reloaded
+2026-10-25T08:19:45+09:00 | INFO | Request 6545 handled in 7022 ms
+2026-10-25T08:25:32+09:00 | WARNING | Retry 5 of 5 | queue=orders
+2026-10-25T08:33:16+09:00 | DEBUG | GC pause 5521 ms
+2026-10-25T08:36:54+09:00 | DEBUG | Cache miss for key user:4489
+2026-10-25T08:40:40+09:00 | INFO | Config reloaded
+2026-10-25T08:49:18+09:00 | INFO | User 455 logged in
+2026-10-25T08:53:46+09:00 | INFO | Config reloaded
+2026-10-25T08:56:49+09:00 | INFO | Job 7439 finished, previous ERROR cleared
+2026-10-25T09:05:13+09:00 | INFO | Config reloaded
+2026-10-25T09:09:41+09:00 | INFO | Request 5247 handled in 8822 ms
+2026-10-25T09:16:11+09:00 | WARNING | Retry 2 of 5 | queue=orders
+2026-10-25T09:19:27+09:00 | INFO | Request 1538 handled in 6417 ms
+2026-10-25T09:26:03+09:00 | DEBUG | Heartbeat 5195
+2026-10-25T09:28:37+09:00 | WARNING | Retry 7 of 5 | queue=orders
+2026-10-25T09:36:39+09:00 | INFO | Health check ok
+2026-10-25T09:41:41+09:00 | WARNING | Slow query: 6175 ms
+2026-10-25T09:45:45+09:00 | INFO | Job 6719 finished, previous ERROR cleared
+2026-10-25T09:50:00+09:00 | WARNING | Slow query: 2093 ms
+2026-10-25T09:56:12+09:00 | DEBUG | Кэш обновлён за 2526 мс
+2026-10-25T10:01:48+09:00 | INFO | Request 845 handled in 6940 ms
+2026-10-25T10:11:55+09:00 | DEBUG | Сессий в памяти: 2490
+2026-10-25T10:14:00+09:00 | DEBUG | Heartbeat 7740
+2026-10-25T10:16:05+09:00 | CRITICAL | Disk sda9277 is read-only
+2026-10-25T10:17:21+09:00 | ERROR | Timeout after 1564 ms for user 8044
+2026-10-25T10:19:01+09:00 | WARNING | Retry 1 of 5 | queue=orders
+2026-10-25T10:19:55+09:00 | ERROR | Timeout after 4324 ms for user 93
+2026-10-25T10:20:26+09:00 | ERROR | Timeout after 9917 ms for user 948
+2026-10-25T10:21:09+09:00 | WARNING | Slow query: 2251 ms
+2026-10-25T10:51:42+09:00 | WARNING | Retry 8 of 5 | queue=orders
+2026-10-25T10:55:31+09:00 | INFO | Health check ok
+2026-10-25T11:04:37+09:00 | DEBUG | GC pause 6494 ms
+2026-10-25T11:11:54+09:00 | DEBUG | GC pause 5719 ms
+2026-10-25T11:16:00+09:00 | INFO | Health check ok
+2026-10-25T11:25:38+09:00 | INFO | Проверка связи: ок
+2026-10-25T11:31:49+09:00 | INFO | Пользователь 3389 вошёл в систему
+2026-10-25T11:34:19+09:00 | DEBUG | Pool size 7382
+2026-10-25T11:37:55+09:00 | INFO | Health check ok
+2026-10-25T11:45:12+09:00 | INFO | Job 2714 finished, previous ERROR cleared
+2026-10-25T11:50:33+09:00 | INFO | Пользователь 8750 вошёл в систему
+2026-10-25T11:55:46+09:00 | DEBUG | Кэш обновлён за 6510 мс
+2026-10-25T12:03:28+09:00 | INFO | Request 6038 handled in 6514 ms
+2026-10-25T12:06:37+09:00 | INFO | Job 5600 finished, previous ERROR cleared
+2026-10-25T12:12:05+09:00 | INFO | Health check ok
+2026-10-25T12:14:27+09:00 | INFO | Request 854 handled in 4737 ms
+2026-10-25T12:21:32+09:00 | DEBUG | Cache miss for key user:4849
+2026-10-25T12:29:05+09:00 | INFO | Health check ok
+2026-10-25T12:31:31+09:00 | WARNING | Slow query: 7335 ms
+2026-10-25T12:40:40+09:00 | DEBUG | Cache miss for key user:5145
+2026-10-25T12:43:53+09:00 | INFO | Request 124 handled in 2352 ms
+2026-10-25T12:45:53+09:00 | INFO | Request 978 handled in 6631 ms
+2026-10-25T12:51:13+09:00 | INFO | Config reloaded
+2026-10-25T13:00:13+09:00 | DEBUG | GC pause 3088 ms
+2026-10-25T13:05:22+09:00 | INFO | Request 6526 handled in 8156 ms
+2026-10-25T13:15:30+09:00 | DEBUG | Соединений в пуле: 4921
+2026-10-25T13:22:17+09:00 | INFO | Config reloaded
+2026-10-25T13:28:14+09:00 | INFO | Job 2337 finished, previous ERROR cleared
+2026-10-25T13:33:37+09:00 | INFO | Request 8027 handled in 1659 ms
+2026-10-25T13:41:36+09:00 | DEBUG | Pool size 7179
+2026-10-25T13:46:11+09:00 | WARNING | Slow query: 4781 ms
+2026-10-25T13:53:16+09:00 | INFO | Config reloaded
+2026-10-25T14:00:24+09:00 | DEBUG | Кэш обновлён за 6046 мс
+2026-10-25T14:04:09+09:00 | WARNING | Retry 5 of 5 | queue=orders
+2026-10-25T14:10:34+09:00 | WARNING | Certificate expires in 1 days
+2026-10-25T14:17:47+09:00 | INFO | User 8481 logged in
+2026-10-25T14:27:12+09:00 | INFO | Config reloaded
+2026-10-25T14:33:47+09:00 | INFO | Request 147 handled in 3585 ms
+2026-10-25T14:41:46+09:00 | ERROR | Timeout after 1992 ms for user 655
+2026-10-25T14:51:45+09:00 | INFO | User 7777 logged in
+2026-10-25T14:57:38+09:00 | INFO | Job 4911 finished, previous ERROR cleared
+2026-10-25T15:07:47+09:00 | DEBUG | Cache miss for key user:2289
+2026-10-25T15:16:53+09:00 | INFO | Request 4403 handled in 6584 ms
+2026-10-25T15:22:43+09:00 | WARNING | Диск заполнен на 88%
+2026-10-25T15:29:54+09:00 | WARNING | Retry 6 of 5 | queue=orders
+2026-10-25T15:38:07+09:00 | WARNING | Certificate expires in 1 days
+2026-10-25T15:45:08+09:00 | WARNING | Память: 953 МБ из 16384
+2026-10-25T15:47:01+09:00 | WARNING | Память: 5296 МБ из 16384
+2026-10-25T15:49:58+09:00 | INFO | User 6823 logged in
+2026-10-25T15:54:03+09:00 | WARNING | Медленный ответ склада: 8506 мс
+2026-10-25T15:56:53+09:00 | INFO | Request 1325 handled in 1768 ms
+2026-10-25T16:05:55+09:00 | INFO | Config reloaded
+2026-10-25T16:09:51+09:00 | INFO | Заказ 2439 оформлен
+2026-10-25T16:12:22+09:00 | DEBUG | Heartbeat 1822
+2026-10-25T16:15:32+09:00 | ERROR | Таймаут 9856 мс при запросе к складу
+2026-10-25T16:24:46+09:00 | DEBUG | Heartbeat 1177
+2026-10-25T16:28:56+09:00 | INFO | Health check ok
+2026-10-25T16:33:39+09:00 | INFO | Job 2139 finished, previous ERROR cleared
+2026-10-25T16:38:57+09:00 | WARNING | Retry 1 of 5 | queue=orders
+2026-10-25T16:44:06+09:00 | INFO | Request 209 handled in 3217 ms
+2026-10-25T16:52:00+09:00 | INFO | Пользователь 3976 вошёл в систему
+2026-10-25T16:56:32+09:00 | INFO | User 2330 logged in
+2026-10-25T17:04:24+09:00 | DEBUG | Cache miss for key user:625
+2026-10-25T17:11:10+09:00 | DEBUG | Соединений в пуле: 6497
+2026-10-25T17:19:42+09:00 | INFO | Request 2434 handled in 6456 ms
+2026-10-25T17:25:42+09:00 | INFO | User 3267 logged in
+2026-10-25T17:28:56+09:00 | INFO | Config reloaded
+2026-10-25T17:35:43+09:00 | INFO | Запрос 9891 обработан за 2677 мс
+2026-10-25T17:43:17+09:00 | INFO | Job 6215 finished, previous ERROR cleared
+2026-10-25T17:45:40+09:00 | DEBUG | Pool size 6398
+2026-10-25T17:50:15+09:00 | WARNING | Retry 8 of 5 | queue=orders
+2026-10-25T17:54:57+09:00 | DEBUG | Heartbeat 316
+2026-10-25T17:58:19+09:00 | WARNING | Retry 7 of 5 | queue=orders
+2026-10-25T18:08:14+09:00 | INFO | Запрос 7919 обработан за 2090 мс
+2026-10-25T18:13:20+09:00 | INFO | Health check ok
+2026-10-25T18:22:46+09:00 | INFO | Пользователь 1598 вошёл в систему
+2026-10-25T18:25:50+09:00 | WARNING | Certificate expires in 6 days
+2026-10-25T18:34:24+09:00 | DEBUG | Pool size 8964
+2026-10-25T18:42:50+09:00 | INFO | Health check ok
+2026-10-25T18:50:48+09:00 | INFO | Проверка связи: ок
+2026-10-25T18:54:38+09:00 | INFO | Проверка связи: ок
+2026-10-25T19:03:03+09:00 | DEBUG | Pool size 1445
+2026-10-25T19:06:22+09:00 | INFO | Запрос 7471 обработан за 7498 мс
+2026-10-25T19:10:15+09:00 | DEBUG | Cache miss for key user:4030
+2026-10-25T19:16:41+09:00 | INFO | Request 4958 handled in 3159 ms
+2026-10-25T19:24:50+09:00 | INFO | Health check ok
+2026-10-25T19:35:00+09:00 | DEBUG | Cache miss for key user:2252
+2026-10-25T19:43:30+09:00 | INFO | Job 5099 finished, previous ERROR cleared
+2026-10-25T19:51:08+09:00 | DEBUG | Heartbeat 7661
+2026-10-25T19:54:35+09:00 | INFO | User 1057 logged in
+2026-10-25T19:58:22+09:00 | DEBUG | Кэш обновлён за 4662 мс
+2026-10-25T20:06:50+09:00 | INFO | Пользователь 963 вошёл в систему
+2026-10-25T20:08:51+09:00 | INFO | Health check ok
+2026-10-25T20:16:52+09:00 | INFO | Проверка связи: ок
+2026-10-25T20:23:43+09:00 | INFO | Config reloaded
