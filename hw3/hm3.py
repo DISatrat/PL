@@ -122,9 +122,170 @@ def detect_encoding(file_path, server_timezone):
 
     return best_encoding
 
+#ИИ
+def is_ambiguous_time(dt, timezone):
+    """
+    Проверяет, встречается ли местное время дважды
+    из-за перевода часов назад.
+    """
+
+    time_fold_0 = dt.replace(tzinfo=timezone, fold=0)
+    time_fold_1 = dt.replace(tzinfo=timezone, fold=1)
+
+    return time_fold_0.utcoffset() != time_fold_1.utcoffset()
+
+
+def attach_timezone(dt, timezone, fold):
+    """
+    Добавляет часовой пояс к местному времени
+    с учётом fold.
+    """
+
+    return dt.replace(tzinfo=timezone, fold=fold)
+
+
+def process_file(file_path, server_timezone):
+    """
+    Обрабатывает все строки одного файла.
+
+    Возвращает:
+        parsed_logs - разобранные записи;
+        bad_lines   - некорректные строки.
+    """
+
+    encoding = detect_encoding(file_path, server_timezone)
+
+    print(
+        f"[INFO] Файл {file_path.name}: "
+        f"определена кодировка {encoding}"
+    )
+
+    content = file_path.read_bytes().decode(encoding)
+
+    parsed_logs = []
+    bad_lines = []
+
+    previous_naive_time = None
+    second_pass = False
+
+    for line_no, line in enumerate(content.splitlines(), start=1):
+
+        if not line.strip():
+            continue
+
+        try:
+            log_time, level, message = parse_line(
+                line,
+                server_timezone
+            )
+
+            if log_time.tzinfo is not None:
+
+                # Если время изначально было без пояса,
+                # определяем повторяющийся час.
+                # В parse_line такие времена уже получили пояс,
+                # поэтому проверяем исходную строку отдельно.
+                time_text = line.strip().split(" | ", maxsplit=2)[0]
+                original_time = datetime.fromisoformat(time_text)
+
+                if original_time.tzinfo is None:
+
+                    if (
+                        previous_naive_time is not None
+                        and original_time < previous_naive_time
+                        and is_ambiguous_time(
+                            original_time,
+                            server_timezone
+                        )
+                    ):
+                        second_pass = True
+
+                    if second_pass and not is_ambiguous_time(
+                        original_time,
+                        server_timezone
+                    ):
+                        second_pass = False
+
+                    fold = 1 if second_pass else 0
+
+                    log_time = attach_timezone(
+                        original_time,
+                        server_timezone,
+                        fold
+                    )
+
+                    previous_naive_time = original_time
+
+            msk_time = log_time.astimezone(MSK)
+
+            parsed_logs.append({
+                "time": msk_time,
+                "level": level,
+                "message": message
+            })
+
+        except ValueError as error:
+
+            bad_lines.append({
+                "file": file_path.name,
+                "line_no": line_no,
+                "reason": str(error)
+            })
+
+            print(
+                f"[BAD] {file_path.name}:{line_no} - {error}"
+            )
+
+    return parsed_logs, bad_lines
+
+
+def analyze_logs():
+
+    all_logs = []
+    bad_lines = []
+
+    for server, timezone_name in SERVER_TIMEZONES.items():
+
+        file_path = LOGS_DIR / f"{server}.log"
+        server_timezone = ZoneInfo(timezone_name)
+
+        if not file_path.exists():
+            print(f"[WARNING] Файл {file_path.name} не найден")
+            continue
+
+        parsed_logs, file_bad_lines = process_file(
+            file_path,
+            server_timezone
+        )
+
+        all_logs.extend(parsed_logs)
+        bad_lines.extend(file_bad_lines)
+
+    return all_logs, bad_lines
+
+
+def calculate_levels(logs):
+
+    levels = {
+        level: 0
+        for level in LEVELS
+    }
+
+    for log in logs:
+        levels[log["level"]] += 1
+
+    return levels
+
 
 def main():
-    print('main')
+
+    logs, bad_lines = analyze_logs()
+
+    print(f"\nВсего разобрано строк: {len(logs)}")
+    print(f"Некорректных строк: {len(bad_lines)}")
+
+    print("\n Анализ завершён.")
+
 
 if __name__ == "__main__":
     main()
